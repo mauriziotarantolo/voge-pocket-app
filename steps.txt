@@ -1,0 +1,123 @@
+=== 18:36:20 simulators
+=== 18:36:40 install
+
+Install command complete in 1044 ms
+phone ip 10.0.2.16
+=== 18:37:48 turn the switch on
+tapped 'Inizia' at 540 2219
+tapped 'Android Auto sul TFT' at 542 899
+tapped 'Torna alla schermata' at 542 2192
+tapped 'Collega da solo quando' at 154 1355
+=== 18:38:48 A: app closed, phone locked with a PIN
+Pin set to '1234'
+process: ''
+mShowingDream=false mDreamingLockscreen=true isKeyguardShowing=true mWakefulness=Asleep
+scooter on: Broadcast completed: result=0
+mShowingDream=false mDreamingLockscreen=false isKeyguardShowing=true mWakefulness=Awake
+OK A (locked, app closed): the TFT has video after 3 s
+mShowingDream=false mDreamingLockscreen=true isKeyguardShowing=true mWakefulness=Awake
+OK A2 (screen off, still running): the TFT has video after 1 s
+18:39:50.156 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 21 KiB/s) empty 0 · total frames 564
+=== 18:39:50 B: the rider disconnects, the Bluetooth comes back at once: nothing must start
+tapped 'Scollega' at 540 1064
+scooter on: Broadcast completed: result=0
+FAILED B (must fail: just disconnected): no video on the TFT after 25 s
+=== 18:40:46 C: later the scooter is switched on again, phone in use
+scooter on: Broadcast completed: result=0
+OK C (unlocked, from the home screen): the TFT has video after 10 s
+mShowingDream=false mDreamingLockscreen=false isKeyguardShowing=false mWakefulness=Awake
+topResumedActivity=ActivityRecord{265767939 u0 it.vogepocket.tft/dev.zanderp.opencfmoto.MainActivity t8}
+=== 18:41:45 D: app closed, phone locked and its screen can't light up (folded phone in the pocket)
+tapped 'Scollega' at 540 1129
+process: ''
+mShowingDream=false mDreamingLockscreen=true isKeyguardShowing=true mWakefulness=Asleep
+scooter on: Broadcast completed: result=0
+OK D (folded): the TFT has video after 8 s
+mShowingDream=false mDreamingLockscreen=true isKeyguardShowing=true mWakefulness=Asleep
+    isForeground=true foregroundId=2 types=0x00000098 foregroundNoti=Notification(channel=opencfmoto_androidauto shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONLY_ALERT_ONCE|NO_CLEAR|FOREGROUND_SERVICE color=0x00000000 actions=1 vis=PRIVATE)
+OK D2 (still running): the TFT has video after 1 s
+    isForeground=true foregroundId=2 types=0x00000098 foregroundNoti=Notification(channel=opencfmoto_androidauto shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONLY_ALERT_ONCE|NO_CLEAR|FOREGROUND_SERVICE color=0x00000000 actions=1 vis=PRIVATE)
+=== 18:44:13 E: without «Mostra sopra altre app», locked: a notification to tap
+NOT FOUND 'Home'
+tapped 'Android Auto sul TFT' at 403 206
+tapped 'Scollega' at 540 1129
+scooter on: Broadcast completed: result=0
+                android.title=String ( è acceso)
+19:36:33.453  ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10141; uidState: BTOP; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=com.google.android.apps.wellbeing/com.google
+19:36:43.117  ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.messaging; callingUid: 10146; uidState: SVC ; uidBFSL: n/a; intent: Intent { xflg=0x4 cmp=com.google.android.apps.messaging/com.google.ap
+19:36:44.865  ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.messaging; callingUid: 10146; uidState: FGS ; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.messaging/com.google.apps.tik
+19:38:38.502  OpenCfMoto: [AUTO] start with the scooter: on (VOGE-PROVA)
+19:39:05.774  OpenCfMoto: [BT-TRIG] VOGE-PROVA connected (test)
+19:39:05.775  OpenCfMoto: [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:39:05.777  OpenCfMoto: → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:39:06.396  OpenCfMoto: [AUTO] phone locked: showing the connection over the lock screen
+19:39:06.405  ActivityManager: Background started FGS: Allowed [callingPackage: it.vogepocket.tft; callingUid: 10216; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=it.vogepocket.tft/dev.zanderp.opencfmoto.AndroidAutoService 
+19:39:07.091  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:39:07.122  OpenCfMoto: [AA] foreground service up (wake + Wi-Fi locks held)
+19:39:11.869  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:39:20.405  OpenCfMoto: [AUTO] start with the scooter over: streaming after 14 s, back to the lock screen
+19:40:15.740  OpenCfMoto: [AA] foreground service stopped
+19:40:21.116  OpenCfMoto: [BT-TRIG] VOGE-PROVA connected (test)
+19:40:21.117  OpenCfMoto: [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:40:21.118  OpenCfMoto: [BT-TRIG] the rider has just disconnected — ignored
+19:41:26.302  OpenCfMoto: [BT-TRIG] VOGE-PROVA connected (test)
+19:41:26.303  OpenCfMoto: [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:41:26.304  OpenCfMoto: → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:41:26.808  ActivityManager: Background started FGS: Allowed [callingPackage: it.vogepocket.tft; callingUid: 10216; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=it.vogepocket.tft/dev.zanderp.opencfmoto.AndroidAutoService 
+19:41:27.292  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:41:27.299  OpenCfMoto: [AA] foreground service up (wake + Wi-Fi locks held)
+19:41:32.553  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:41:40.735  OpenCfMoto: [AUTO] start with the scooter over: streaming after 14 s
+19:41:58.671  OpenCfMoto: [AA] foreground service stopped
+19:43:15.909  OpenCfMoto: [TRACE] 26/12 19:39:05  [BT-TRIG] VOGE-PROVA connected (test)
+19:43:15.909  OpenCfMoto: [TRACE] 26/12 19:39:05  [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:43:15.909  OpenCfMoto: [TRACE] 26/12 19:39:05  → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:43:15.909  OpenCfMoto: [TRACE] 26/12 19:40:21  [BT-TRIG] VOGE-PROVA connected (test)
+19:43:15.909  OpenCfMoto: [TRACE] 26/12 19:40:21  [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:43:15.909  OpenCfMoto: [TRACE] 26/12 19:40:21  [BT-TRIG] the rider has just disconnected — ignored
+19:43:15.909  OpenCfMoto: [TRACE] 26/12 19:41:26  [BT-TRIG] VOGE-PROVA connected (test)
+19:43:15.909  OpenCfMoto: [TRACE] 26/12 19:41:26  [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:43:15.909  OpenCfMoto: [TRACE] 26/12 19:41:26  → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:43:15.916  OpenCfMoto: [BT-TRIG] VOGE-PROVA connected (test)
+19:43:15.917  OpenCfMoto: [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:43:15.920  OpenCfMoto: → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:43:16.514  OpenCfMoto: [AUTO] phone locked: showing the connection over the lock screen
+19:43:16.532  ActivityManager: Background started FGS: Allowed [callingPackage: it.vogepocket.tft; callingUid: 10216; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=it.vogepocket.tft/dev.zanderp.opencfmoto.AndroidAutoService 
+19:43:16.706  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:43:16.708  OpenCfMoto: [AA] foreground service up (wake + Wi-Fi locks held)
+19:43:20.888  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:43:28.519  OpenCfMoto: [AUTO] start with the scooter over: streaming after 12 s, back to the lock screen
+19:45:02.895  OpenCfMoto: [AA] foreground service stopped
+19:46:09.950  OpenCfMoto: [BT-TRIG] VOGE-PROVA connected (test)
+19:46:09.951  OpenCfMoto: [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:46:09.952  OpenCfMoto: → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:46:09.954  OpenCfMoto: → scooter on: no "display over other apps" permission — tap the notification to connect
+longest pauses of the interface (frames, 60 = 1 s):
+  19:37:51.560 117
+  19:37:54.093 151
+  19:39:07.618 60
+  19:40:01.252 334
+  19:40:03.325 105
+  19:41:29.447 80
+  19:44:07.468 382
+  19:44:09.479 107
+104687:12-26 19:44:19.344 12943 12964 E AndroidRuntime: FATAL EXCEPTION: UiAutomation
+104688:12-26 19:44:19.344 12943 12964 E AndroidRuntime: PID: 12943
+104689:12-26 19:44:19.344 12943 12964 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+104690:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+104691:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+104692:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.accessibilityservice.IAccessibilityServiceConnection$Stub$Proxy.findAccessibilityNodeInfoByAccessibilityId(IAccessibilityServiceConnection.java:1233)
+104693:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.view.accessibility.AccessibilityInteractionClient.findAccessibilityNodeInfoByAccessibilityId(AccessibilityInteractionClient.java:671)
+104694:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.view.accessibility.AccessibilityNodeInfo.refresh(AccessibilityNodeInfo.java:1345)
+104695:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.view.accessibility.AccessibilityCache$AccessibilityNodeRefresher.refreshNode(AccessibilityCache.java:933)
+104696:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.view.accessibility.AccessibilityCache.onAccessibilityEvent(AccessibilityCache.java:309)
+104697:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.view.accessibility.AccessibilityInteractionClient.onAccessibilityEvent(AccessibilityInteractionClient.java:1173)
+104698:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.lambda$onAccessibilityEvent$2(AccessibilityService.java:2993)
+104699:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper.$r8$lambda$BK9U4O9uTvtOrxe1k6nU74w4nWg(Unknown Source:0)
+104700:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.accessibilityservice.AccessibilityService$IAccessibilityServiceClientWrapper$$ExternalSyntheticLambda8.run(D8$$SyntheticClass:0)
+104701:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:995)
+104702:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:103)
+104703:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:248)
+104704:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:338)
+104705:12-26 19:44:19.344 12943 12964 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+104716:12-26 19:44:19.345 12943 12964 E AndroidRuntime: Couldn't report crash. Here's the crash:
