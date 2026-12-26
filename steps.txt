@@ -1,0 +1,104 @@
+=== 18:42:44 simulators
+=== 18:43:04 install
+
+Install command complete in 2368 ms
+phone ip 10.0.2.16
+=== 18:44:14 turn the switch on
+tapped 'Inizia' at 540 2221
+tapped 'Android Auto sul TFT' at 542 899
+tapped 'Torna alla schermata' at 542 2192
+tapped 'Collega da solo quando' at 154 1420
+=== 18:45:20 A: app closed, phone locked with a PIN
+Pin set to '1234'
+process: ''
+mShowingDream=false mDreamingLockscreen=true isKeyguardShowing=true mWakefulness=Asleep
+scooter on: Broadcast completed: result=0
+mShowingDream=false mDreamingLockscreen=false isKeyguardShowing=true mWakefulness=Awake
+OK A (locked, app closed): the TFT has video after 3 s
+mShowingDream=false mDreamingLockscreen=true isKeyguardShowing=true mWakefulness=Awake
+OK A2 (screen off, still running): the TFT has video after 1 s
+18:46:23.606 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+=== 18:46:24 B: the rider disconnects, the Bluetooth comes back at once: nothing must start
+tapped 'Scollega' at 540 1129
+scooter on: Broadcast completed: result=0
+FAILED B (must fail: just disconnected): no video on the TFT after 25 s
+=== 18:47:26 C: later the scooter is switched on again, phone in use
+scooter on: Broadcast completed: result=0
+OK C (unlocked, from the home screen): the TFT has video after 9 s
+mShowingDream=false mDreamingLockscreen=false isKeyguardShowing=false mWakefulness=Awake
+topResumedActivity=ActivityRecord{134129958 u0 it.vogepocket.tft/dev.zanderp.opencfmoto.MainActivity t8}
+=== 18:48:26 D: app closed, phone locked and its screen can't light up (folded phone in the pocket)
+tapped 'Scollega' at 540 1129
+process: ''
+mShowingDream=false mDreamingLockscreen=true isKeyguardShowing=true mWakefulness=Asleep
+scooter on: Broadcast completed: result=0
+OK D (folded): the TFT has video after 10 s
+mShowingDream=false mDreamingLockscreen=true isKeyguardShowing=true mWakefulness=Asleep
+    isForeground=true foregroundId=2 types=0x00000098 foregroundNoti=Notification(channel=opencfmoto_androidauto shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONLY_ALERT_ONCE|NO_CLEAR|FOREGROUND_SERVICE color=0x00000000 actions=1 vis=PRIVATE)
+OK D2 (still running): the TFT has video after 1 s
+    isForeground=true foregroundId=2 types=0x00000098 foregroundNoti=Notification(channel=opencfmoto_androidauto shortcut=null contentView=null vibrate=null sound=null defaults=0 flags=ONLY_ALERT_ONCE|NO_CLEAR|FOREGROUND_SERVICE color=0x00000000 actions=1 vis=PRIVATE)
+=== 18:50:59 E: without «Mostra sopra altre app», locked: a notification to tap
+NOT FOUND 'Home'
+tapped 'Android Auto sul TFT' at 403 206
+tapped 'Scollega' at 540 1129
+scooter on: Broadcast completed: result=0
+                android.title=String ( è acceso)
+19:43:14.589  ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10141; uidState: BTOP; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=com.google.android.apps.wellbeing/com.google
+19:43:24.348  ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.messaging; callingUid: 10146; uidState: TRNB; uidBFSL: n/a; intent: Intent { xflg=0x4 cmp=com.google.android.apps.messaging/com.google.ap
+19:43:28.954  ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.messaging; callingUid: 10146; uidState: FGS ; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.messaging/com.google.apps.tik
+19:45:08.827  OpenCfMoto: [AUTO] start with the scooter: on (VOGE-PROVA)
+19:45:36.560  OpenCfMoto: [BT-TRIG] VOGE-PROVA connected (test)
+19:45:36.562  OpenCfMoto: [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:45:36.566  OpenCfMoto: → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:45:37.241  OpenCfMoto: [AUTO] phone locked: showing the connection over the lock screen
+19:45:37.259  ActivityManager: Background started FGS: Allowed [callingPackage: it.vogepocket.tft; callingUid: 10216; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=it.vogepocket.tft/dev.zanderp.opencfmoto.AndroidAutoService 
+19:45:37.484  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:45:37.494  OpenCfMoto: [AA] foreground service up (wake + Wi-Fi locks held)
+19:45:44.169  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:45:51.249  OpenCfMoto: [AUTO] start with the scooter over: streaming after 14 s, back to the lock screen
+19:46:55.193  OpenCfMoto: [AA] foreground service stopped
+19:47:00.582  OpenCfMoto: [BT-TRIG] VOGE-PROVA connected (test)
+19:47:00.583  OpenCfMoto: [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:47:00.585  OpenCfMoto: [BT-TRIG] the rider has just disconnected — ignored
+19:48:05.831  OpenCfMoto: [BT-TRIG] VOGE-PROVA connected (test)
+19:48:05.832  OpenCfMoto: [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:48:05.834  OpenCfMoto: → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:48:06.417  ActivityManager: Background started FGS: Allowed [callingPackage: it.vogepocket.tft; callingUid: 10216; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=it.vogepocket.tft/dev.zanderp.opencfmoto.AndroidAutoService 
+19:48:06.939  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:48:06.963  OpenCfMoto: [AA] foreground service up (wake + Wi-Fi locks held)
+19:48:14.488  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:48:23.077  OpenCfMoto: [AUTO] start with the scooter over: streaming after 16 s
+19:48:39.627  OpenCfMoto: [AA] foreground service stopped
+19:49:56.924  OpenCfMoto: [TRACE] 26/12 19:45:36  [BT-TRIG] VOGE-PROVA connected (test)
+19:49:56.924  OpenCfMoto: [TRACE] 26/12 19:45:36  [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:49:56.924  OpenCfMoto: [TRACE] 26/12 19:45:36  → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:49:56.925  OpenCfMoto: [TRACE] 26/12 19:47:00  [BT-TRIG] VOGE-PROVA connected (test)
+19:49:56.926  OpenCfMoto: [TRACE] 26/12 19:47:00  [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:49:56.927  OpenCfMoto: [TRACE] 26/12 19:47:00  [BT-TRIG] the rider has just disconnected — ignored
+19:49:56.927  OpenCfMoto: [TRACE] 26/12 19:48:05  [BT-TRIG] VOGE-PROVA connected (test)
+19:49:56.927  OpenCfMoto: [TRACE] 26/12 19:48:05  [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:49:56.928  OpenCfMoto: [TRACE] 26/12 19:48:05  → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:49:56.938  OpenCfMoto: [BT-TRIG] VOGE-PROVA connected (test)
+19:49:56.940  OpenCfMoto: [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:49:56.944  OpenCfMoto: → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:49:57.630  OpenCfMoto: [AUTO] phone locked: showing the connection over the lock screen
+19:49:57.646  ActivityManager: Background started FGS: Allowed [callingPackage: it.vogepocket.tft; callingUid: 10216; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=it.vogepocket.tft/dev.zanderp.opencfmoto.AndroidAutoService 
+19:49:57.947  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:49:57.953  OpenCfMoto: [AA] foreground service up (wake + Wi-Fi locks held)
+19:50:03.720  OpenCfMoto: [AA] foreground service type updated (fgType=152, mic=true)
+19:50:11.634  OpenCfMoto: [AUTO] start with the scooter over: streaming after 14 s, back to the lock screen
+19:51:49.954  OpenCfMoto: [AA] foreground service stopped
+19:52:57.030  OpenCfMoto: [BT-TRIG] VOGE-PROVA connected (test)
+19:52:57.031  OpenCfMoto: [BT-TRIG] trigger device VOGE-PROVA (**:**:**:**:00:01) connected · AA service=false
+19:52:57.032  OpenCfMoto: → BT trigger: VOGE-PROVA connected — the scooter is on, starting Connect
+19:52:57.035  OpenCfMoto: → scooter on: no "display over other apps" permission — tap the notification to connect
+longest pauses of the interface (frames, 60 = 1 s):
+  19:44:19.706 272
+  19:44:22.123 144
+  19:44:51.401 111
+  19:46:38.788 644
+  19:46:42.197 171
+  19:48:07.527 64
+  19:48:10.973 190
+  19:50:55.445 603
+  19:50:58.643 166
