@@ -1,0 +1,152 @@
+=== 18:41:34 simulators
+=== 18:41:59 install
+
+Install command complete in 2337 ms
+phone ip 10.0.2.16
+=== 18:43:10 connect
+tapped 'Inizia' at 540 2219
+tapped 'Android Auto sul TFT' at 542 896
+tapped 'Torna alla schermata' at 542 2192
+tapped 'Collega al TFT' at 540 1076
+tft-01-mappa 24478 bytes · video 1284518
+=== 18:45:04 the notice: Annulla, then yes
+tapped 'Attiva la dashcam' at 540 1877
+tapped 'Annulla' at 230 2218
+tapped 'Attiva la dashcam' at 540 1788
+tapped 'Ho capito' at 738 2219
+tft-03-mappa-davanti 50377 bytes · video 3279011
+tapped 'Mappa e retro' at 540 2009
+tft-04-mappa-retro 50745 bytes · video 4548063
+=== 18:46:36 the dashcam stops sending, its Wi-Fi still there (12 s)
+tft-05a-dopo-2s 51106 bytes · video 4668462
+tft-05b-dopo-6s 40333 bytes · video 4906428
+tft-05c-tornata 50447 bytes · video 5826706
+=== 18:47:05 its Wi-Fi goes away for 50 s
+tft-06a-la-cerco 40357 bytes · video 6335707
+tft-06b-solo-mappa 24791 bytes · video 7733601
+tft-06c-tornata 51331 bytes · video 8422585
+=== 18:48:13 full view: the same, back to the map and not to a black screen
+tapped 'Posteriore' at 540 1775
+tft-07a-intera 27950 bytes · video 9528506
+tft-07b-la-cerco 40603 bytes · video 10008084
+tft-07c-tornata 27733 bytes · video 10370227
+=== 18:49:13 off, and on again with «non chiedermelo»
+tapped 'Mappa' at 847 1521
+tft-08-mappa 24554 bytes · video 10631219
+tapped 'Mappa e davanti' at 233 1862
+tapped 'Non chiedermelo' at 109 2082
+tapped 'Ho capito' at 738 2218
+tft-08b-davanti 50526 bytes · video 11893191
+tapped 'Mappa' at 847 1862
+tapped 'Mappa e retro' at 540 1978
+tft-09-senza-avviso 51352 bytes · video 13080248
+tapped 'Spegni la dashcam' at 540 1967
+tft-10-spenta 24831 bytes · video 14135008
+=== 18:51:01 bigger Android Auto
+tapped 'Grande' at 836 2213
+tft-11-grande 32103 bytes · video 16258044
+tapped 'Grande' at 836 2111
+19:44:05.965  OpenCfMoto: → bike profile (QR ssid=SIM-VOGE modelId=37504): CFDL16 / legacy (BIKE A) → AA 1280x720 @160dpi (size: small) [match-aspect AUTO: margins 0x140]
+19:45:50.884  OpenCfMoto: [CAM] notice accepted: only with the scooter standing still
+19:45:50.886  OpenCfMoto: [CAM] front camera on the dash, INSET (DVR 10.0.2.2)
+19:45:50.888  OpenCfMoto: [CAM] camera layer on (1280x720) — Android Auto keeps running behind it
+19:45:51.008  OpenCfMoto: [SPLIT] Android Auto keeps 768x580 of its picture (right margin +512)
+19:45:51.559  OpenCfMoto: [CAM] DVR live view → front: HTTP/1.0 200 OK | 0 OK
+19:45:52.297  OpenCfMoto: [CAM] RTSP playing rtsp://127.0.0.1:554/liveRTSP/v1/track0 (session timeout 60s)
+19:45:52.339  OpenCfMoto: [CAM] first keyframe from the DVR
+19:45:52.913  OpenCfMoto: [CAM] picture 640x360
+19:46:02.156  OpenCfMoto: [CAM] 10 s: fed 119, shown 119, dropped 0 (11 fps)
+19:46:12.187  OpenCfMoto: [CAM] 10 s: fed 120, shown 120, dropped 0 (12 fps)
+19:46:22.232  OpenCfMoto: [CAM] 10 s: fed 121, shown 120, dropped 0 (12 fps)
+19:46:24.331  OpenCfMoto: [CAM] switch to rear (INSET)
+19:46:24.944  OpenCfMoto: [CAM] DVR live view → rear: HTTP/1.0 200 OK | 0 OK
+19:46:25.479  OpenCfMoto: [CAM] RTSP playing rtsp://127.0.0.1:554/liveRTSP/v1/track0 (session timeout 60s)
+19:46:25.521  OpenCfMoto: [CAM] first keyframe from the DVR
+19:46:25.586  OpenCfMoto: [CAM] picture 640x360
+19:46:38.347  OpenCfMoto: [CAM] stream lost after 13s: SocketTimeoutException Read timed out
+19:46:42.869  OpenCfMoto: [CAM] camera command failed: SocketTimeoutException Read timed out
+19:46:42.870  OpenCfMoto: [CAM] stream lost after 4s: SocketTimeoutException Read timed out
+19:46:49.216  OpenCfMoto: [CAM] DVR live view → rear: HTTP/1.0 200 OK | 0 OK
+19:46:49.751  OpenCfMoto: [CAM] RTSP playing rtsp://127.0.0.1:554/liveRTSP/v1/track0 (session timeout 60s)
+19:46:49.792  OpenCfMoto: [CAM] first keyframe from the DVR
+19:46:49.857  OpenCfMoto: [CAM] picture 640x360
+19:46:59.795  OpenCfMoto: [CAM] 10 s: fed 121, shown 120, dropped 0 (12 fps)
+19:47:04.329  OpenCfMoto: [CAM] test: dashcam away
+19:47:07.206  OpenCfMoto: [CAM] stream lost after 21s: SocketTimeoutException Read timed out
+19:47:07.739  OpenCfMoto: [CAM] the dashcam isn't there: looking for it, with the map on
+19:47:37.813  OpenCfMoto: [SPLIT] Android Auto keeps 1280x580 of its picture (right margin +0)
+19:47:56.849  OpenCfMoto: [CAM] test: dashcam back
+19:47:57.327  OpenCfMoto: [CAM] the dashcam is back after 49 s
+19:47:57.829  OpenCfMoto: [CAM] DVR live view → rear: HTTP/1.0 200 OK | 0 OK
+19:47:58.363  OpenCfMoto: [CAM] RTSP playing rtsp://127.0.0.1:554/liveRTSP/v1/track0 (session timeout 60s)
+19:47:58.405  OpenCfMoto: [CAM] first keyframe from the DVR
+19:47:58.482  OpenCfMoto: [CAM] picture 640x360
+19:47:58.543  OpenCfMoto: [SPLIT] Android Auto keeps 768x580 of its picture (right margin +512)
+19:48:08.378  OpenCfMoto: [CAM] 10 s: fed 121, shown 120, dropped 0 (12 fps)
+19:48:12.264  OpenCfMoto: [CAM] test: dashcam back
+19:48:18.385  OpenCfMoto: [CAM] 10 s: fed 120, shown 120, dropped 0 (12 fps)
+19:48:28.473  OpenCfMoto: [CAM] 10 s: fed 120, shown 121, dropped 0 (12 fps)
+19:48:33.511  OpenCfMoto: [CAM] switch to rear (FULL)
+19:48:33.512  OpenCfMoto: [CAM] stream lost after 36s: SocketException Socket closed
+19:48:34.548  OpenCfMoto: [CAM] DVR live view → rear: HTTP/1.0 200 OK | 0 OK
+19:48:35.092  OpenCfMoto: [CAM] RTSP playing rtsp://127.0.0.1:554/liveRTSP/v1/track0 (session timeout 60s)
+19:48:35.138  OpenCfMoto: [CAM] first keyframe from the DVR
+19:48:35.196  OpenCfMoto: [CAM] picture 640x360
+19:48:35.260  OpenCfMoto: [SPLIT] Android Auto keeps 1280x580 of its picture (right margin +0)
+19:48:44.574  OpenCfMoto: [CAM] test: dashcam away
+19:48:47.544  OpenCfMoto: [CAM] stream lost after 13s: SocketTimeoutException Read timed out
+19:48:47.557  OpenCfMoto: [SPLIT] Android Auto keeps 768x580 of its picture (right margin +512)
+19:48:48.071  OpenCfMoto: [CAM] the dashcam isn't there: looking for it, with the map on
+19:48:57.752  OpenCfMoto: [CAM] test: dashcam back
+19:48:58.088  OpenCfMoto: [CAM] the dashcam is back after 10 s
+19:48:58.591  OpenCfMoto: [CAM] DVR live view → rear: HTTP/1.0 200 OK | 0 OK
+19:48:59.125  OpenCfMoto: [CAM] RTSP playing rtsp://127.0.0.1:554/liveRTSP/v1/track0 (session timeout 60s)
+19:48:59.171  OpenCfMoto: [CAM] first keyframe from the DVR
+19:48:59.226  OpenCfMoto: [CAM] picture 640x360
+19:48:59.290  OpenCfMoto: [SPLIT] Android Auto keeps 1280x580 of its picture (right margin +0)
+19:49:09.141  OpenCfMoto: [CAM] 10 s: fed 121, shown 120, dropped 0 (12 fps)
+19:49:12.959  OpenCfMoto: [CAM] test: dashcam back
+19:49:15.114  OpenCfMoto: [CAM] off — back to Android Auto
+19:49:15.127  OpenCfMoto: [CAM] camera layer off — back to Android Auto
+19:49:48.462  OpenCfMoto: [CAM] notice accepted: only with the scooter standing still · don't ask again
+19:49:48.464  OpenCfMoto: [CAM] front camera on the dash, INSET (DVR 10.0.2.2)
+19:49:48.473  OpenCfMoto: [CAM] camera layer on (1280x720) — Android Auto keeps running behind it
+19:49:48.490  OpenCfMoto: [SPLIT] Android Auto keeps 768x580 of its picture (right margin +512)
+19:49:49.003  OpenCfMoto: [CAM] DVR live view → front: HTTP/1.0 200 OK | 0 OK
+19:49:49.539  OpenCfMoto: [CAM] RTSP playing rtsp://127.0.0.1:554/liveRTSP/v1/track0 (session timeout 60s)
+19:49:49.573  OpenCfMoto: [CAM] first keyframe from the DVR
+19:49:49.704  OpenCfMoto: [CAM] picture 640x360
+19:49:59.527  OpenCfMoto: [CAM] 10 s: fed 120, shown 120, dropped 0 (12 fps)
+19:50:01.985  OpenCfMoto: [CAM] off — back to Android Auto
+19:50:01.996  OpenCfMoto: [SPLIT] Android Auto keeps 1280x580 of its picture (right margin +0)
+19:50:01.997  OpenCfMoto: [CAM] camera layer off — back to Android Auto
+19:50:23.375  OpenCfMoto: [CAM] rear camera on the dash, INSET (DVR 10.0.2.2)
+19:50:23.377  OpenCfMoto: [CAM] camera layer on (1280x720) — Android Auto keeps running behind it
+19:50:23.408  OpenCfMoto: [SPLIT] Android Auto keeps 768x580 of its picture (right margin +512)
+19:50:23.918  OpenCfMoto: [CAM] DVR live view → rear: HTTP/1.0 200 OK | 0 OK
+19:50:24.449  OpenCfMoto: [CAM] RTSP playing rtsp://127.0.0.1:554/liveRTSP/v1/track0 (session timeout 60s)
+19:50:24.491  OpenCfMoto: [CAM] first keyframe from the DVR
+19:50:24.548  OpenCfMoto: [CAM] picture 640x360
+19:50:34.439  OpenCfMoto: [CAM] 10 s: fed 120, shown 119, dropped 0 (11 fps)
+19:50:44.467  OpenCfMoto: [CAM] 10 s: fed 121, shown 121, dropped 0 (12 fps)
+19:50:54.101  OpenCfMoto: [CAM] off — back to Android Auto
+19:50:54.187  OpenCfMoto: [SPLIT] Android Auto keeps 1280x580 of its picture (right margin +0)
+19:50:54.194  OpenCfMoto: [CAM] camera layer off — back to Android Auto
+19:51:21.111  OpenCfMoto: [SIZE] Android Auto on the TFT: large (1280x720 @232dpi)
+19:51:23.638  OpenCfMoto: → bike profile (QR ssid=SIM-VOGE modelId=37504): CFDL16 / legacy (BIKE A) → AA 1280x720 @232dpi (size: large) [match-aspect AUTO: margins 0x140]
+18:44:08 [fake-aa] video asked by the app: resolution (1280, 720) margins [0] [140] dpi [160]
+18:44:08 [fake-aa] RESULT service discovery ok, head unit: ['Plancia', 'AA', '2024', 'vogepocket', 'Plancia', 'AA', '1', '0.1.0', 'Plancia']
+18:44:10 [fake-aa] RESULT streaming 1280x720 test video, 240 frames in loop
+18:45:51 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 (ignored)
+18:47:38 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 (ignored)
+18:47:59 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 (ignored)
+18:48:36 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 (ignored)
+18:48:48 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 (ignored)
+18:49:00 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 (ignored)
+18:49:49 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 (ignored)
+18:50:02 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 (ignored)
+18:50:24 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 (ignored)
+18:50:55 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 (ignored)
+18:51:25 [fake-aa] video asked by the app: resolution (1280, 720) margins [0] [140] dpi [232]
+18:51:25 [fake-aa] RESULT service discovery ok, head unit: ['Plancia', 'AA', '2024', 'vogepocket', 'Plancia', 'AA', '1', '0.1.0', 'Plancia']
+18:51:28 [fake-aa] RESULT streaming 1280x720 test video, 240 frames in loop
