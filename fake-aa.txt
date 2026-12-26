@@ -1,0 +1,87 @@
+18:42:25 [fake-aa] head unit server on 5277
+18:45:12 [fake-aa] the app connected
+18:45:12 [fake-aa] version request 000100010002
+18:45:12 [fake-aa] TLS ok: TLSv1.2 — auth complete
+18:45:12 [fake-aa] video asked by the app: resolution (1280, 720) margins [0] [140] dpi [160]
+18:45:12 [fake-aa] RESULT service discovery ok, head unit: ['Plancia', 'AA', '2024', 'vogepocket', 'Plancia', 'AA', '1', '0.1.0', 'Plancia']
+18:45:15 [fake-aa] microphone channel open
+18:45:15 [fake-aa] video focus GAIN
+18:45:15 [fake-aa] RESULT streaming 1280x720 test video, 240 frames in loop
+18:45:25 [fake-aa] sent 300 frames, acknowledged 299
+18:45:35 [fake-aa] sent 600 frames, acknowledged 599
+18:45:45 [fake-aa] sent 900 frames, acknowledged 899
+18:45:55 [fake-aa] sent 1200 frames, acknowledged 1199
+18:46:05 [fake-aa] sent 1500 frames, acknowledged 1499
+18:46:15 [fake-aa] sent 1800 frames, acknowledged 1799
+18:46:25 [fake-aa] sent 2100 frames, acknowledged 2099
+18:46:35 [fake-aa] sent 2400 frames, acknowledged 2399
+18:46:45 [fake-aa] sent 2700 frames, acknowledged 2699
+18:46:55 [fake-aa] sent 3000 frames, acknowledged 2999
+18:46:56 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 
+18:47:01 [fake-aa] RESULT laid out again in 768 x 580
+18:47:05 [fake-aa] sent 3300 frames, acknowledged 3299
+18:47:15 [fake-aa] sent 3600 frames, acknowledged 3599
+18:47:25 [fake-aa] sent 3900 frames, acknowledged 3896
+18:47:35 [fake-aa] sent 4200 frames, acknowledged 4199
+18:47:45 [fake-aa] sent 4500 frames, acknowledged 4499
+18:47:55 [fake-aa] sent 4800 frames, acknowledged 4799
+18:48:05 [fake-aa] sent 5100 frames, acknowledged 5099
+18:48:15 [fake-aa] sent 5400 frames, acknowledged 5399
+18:48:25 [fake-aa] sent 5700 frames, acknowledged 5699
+18:48:35 [fake-aa] sent 6000 frames, acknowledged 5999
+18:48:45 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 
+18:48:45 [fake-aa] sent 6300 frames, acknowledged 6299
+18:48:49 [fake-aa] RESULT laid out again in 1280 x 580
+18:48:55 [fake-aa] sent 6600 frames, acknowledged 6599
+18:49:05 [fake-aa] sent 6900 frames, acknowledged 6899
+18:49:06 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 
+18:49:09 [fake-aa] RESULT laid out again in 768 x 580
+18:49:15 [fake-aa] sent 7200 frames, acknowledged 7199
+18:49:25 [fake-aa] sent 7500 frames, acknowledged 7498
+18:49:35 [fake-aa] sent 7800 frames, acknowledged 7799
+18:49:44 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 
+18:49:45 [fake-aa] sent 8100 frames, acknowledged 8099
+18:49:49 [fake-aa] RESULT laid out again in 1280 x 580
+18:49:55 [fake-aa] sent 8400 frames, acknowledged 8399
+18:49:56 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 
+18:50:00 [fake-aa] RESULT laid out again in 768 x 580
+18:50:05 [fake-aa] sent 8700 frames, acknowledged 8699
+18:50:08 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 
+18:50:13 [fake-aa] RESULT laid out again in 1280 x 580
+18:50:15 [fake-aa] sent 9000 frames, acknowledged 8999
+18:50:25 [fake-aa] sent 9300 frames, acknowledged 9299
+18:50:35 [fake-aa] sent 9600 frames, acknowledged 9599
+18:50:45 [fake-aa] sent 9900 frames, acknowledged 9899
+18:50:55 [fake-aa] sent 10200 frames, acknowledged 10199
+18:50:58 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 
+18:51:02 [fake-aa] RESULT laid out again in 768 x 580
+18:51:05 [fake-aa] sent 10500 frames, acknowledged 10499
+18:51:12 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 
+18:51:15 [fake-aa] sent 10800 frames, acknowledged 10799
+18:51:17 [fake-aa] RESULT laid out again in 1280 x 580
+18:51:25 [fake-aa] sent 11100 frames, acknowledged 11099
+18:51:34 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 
+18:51:35 [fake-aa] sent 11400 frames, acknowledged 11397
+18:51:37 [fake-aa] RESULT laid out again in 768 x 580
+18:51:45 [fake-aa] sent 11700 frames, acknowledged 11697
+18:51:55 [fake-aa] sent 12000 frames, acknowledged 11999
+18:52:05 [fake-aa] sent 12300 frames, acknowledged 12299
+18:52:06 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 
+18:52:10 [fake-aa] RESULT laid out again in 1280 x 580
+18:52:15 [fake-aa] sent 12600 frames, acknowledged 12599
+18:52:25 [fake-aa] sent 12900 frames, acknowledged 12899
+18:52:33 [fake-aa] session over: ConnectionError closed by the app
+18:52:37 [fake-aa] the app connected
+18:52:37 [fake-aa] version request 000100010002
+18:52:37 [fake-aa] TLS ok: TLSv1.2 — auth complete
+18:52:37 [fake-aa] video asked by the app: resolution (1280, 720) margins [0] [140] dpi [232]
+18:52:37 [fake-aa] RESULT service discovery ok, head unit: ['Plancia', 'AA', '2024', 'vogepocket', 'Plancia', 'AA', '1', '0.1.0', 'Plancia']
+18:52:40 [fake-aa] microphone channel open
+18:52:40 [fake-aa] video focus GAIN
+18:52:40 [fake-aa] RESULT streaming 1280x720 test video, 240 frames in loop
+18:52:50 [fake-aa] sent 300 frames, acknowledged 299
+18:53:00 [fake-aa] sent 600 frames, acknowledged 599
+18:53:10 [fake-aa] sent 900 frames, acknowledged 899
+18:53:20 [fake-aa] sent 1200 frames, acknowledged 1199
+18:53:30 [fake-aa] sent 1500 frames, acknowledged 1498
+18:53:40 [fake-aa] sent 1800 frames, acknowledged 1799
