@@ -1,0 +1,317 @@
+18:42:07.582 [PROBE] listening on 0.0.0.0:10930 - tap Connect in the app
+18:45:05.063 [PROBE] <- 127.0.0.1 cmd=0x70000010 {"phoneType":"Android","packageName":"com.cfmoto.cfmotointernational"}
+18:45:05.063 [PROBE] -> 0x70000011 {"status":true} - dialing back
+18:45:05.063 [SESSION #1] phone 127.0.0.1
+18:45:05.066 [:10922] connected to 127.0.0.1:10922
+18:45:05.080 [CAR_CTRL] <- 0x10001 (CAR_CTRL ack) len=0
+18:45:05.200 [CAR_CTRL] -> CLIENT_INFO (channel 37504, flavor 51)
+18:45:05.228 [CAR_CTRL] <- 0x10011 (CLIENT_INFO reply) len=816 {"pxcVersion":"1.0.2","phoneUUID":"55d4b68b-9014-4644-9450-00a9ffe07aa9","phoneBrand":"google","phoneModel":"sdk_gphone64_x86_64","phoneOsVersion":"36","phoneOs":"Android","package":"com.cfmoto.cfmoto
+18:45:05.228 [CAR_CTRL] phone CLIENT_INFO: supportScreenTouch=None supportSyncCorrectTime=False keys=['appVersionFingerPrint', 'bluetoothName', 'encryptedHUID', 'package', 'phoneBrand', 'phoneModel', 'phoneOs', 'phoneOsVersion', 'phoneUUID', 'pubkey', 'pxcVersion', 'supportFunction']...
+18:45:05.229 [:10922] connected to 127.0.0.1:10922
+18:45:05.242 [CAR_DATA] <- 0x20001 (CAR_DATA ack) len=0
+18:45:05.370 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:05.849 [CAR_CTRL] <- 0x10041 (0x10040 ack) len=0
+18:45:05.895 [CAR_CTRL] -> 0x10040, 0x103e0 CHECK_SN
+18:45:05.897 [CAR_CTRL] <- 0x103e1 (CHECK_SN ack) len=0
+18:45:05.898 [CAR_DATA] <- 0x201c0 (CHECK_SN_RESULT) len=91 {"isOk":true,"errCode":0,"errMsg":"","id":"SIMVOGE0000000000000A","client_set":"easy_conn"}
+18:45:06.370 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:06.595 [:10921] connected to 127.0.0.1:10921
+18:45:06.596 [:10921] -> REQ_RV_CONFIG_CAPTURE 1024x512
+18:45:06.614 [:10921] <- RLY_CONFIG_CAPTURE encoder=2 canvas=1024x512
+18:45:07.215 [:10921] -> REQ_RV_DATA_START (112)
+18:45:07.217 [:10921] <- RLY_RV_DATA_START (113)
+18:45:07.371 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:07.525 [CAR_CTRL] <- 0x10451 (QUERY_TIME reply) len=119 {"time":1798310707337,"currentTime":1798314307337,"currentTimeZone":"Europe/Rome","dateTime":"26.12.2026 19:45:07:337"}
+18:45:07.622 [CAR_CTRL] <- 0x10741 (0x10740 ack) len=0
+18:45:07.699 [CAR_CTRL] -> 0x10450 QUERY_TIME, 0x10740, 0x10630
+18:45:07.699 [:10920] connected to 127.0.0.1:10920
+18:45:07.700 [CAR_CTRL] <- 0x10631 (0x10630 ack) len=0
+18:45:07.712 [:10920] first frame 14482 b (starts 00 00 00 01 67 42)
+18:45:08.371 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:09.371 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:10.371 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:11.372 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:12.373 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:12.599 [STATS] 5 s: pulls 85 frames 84 (16.8/s, 31 KiB/s) empty 0 · total frames 84
+18:45:13.372 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:14.373 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:15.373 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:16.373 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:17.374 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:17.607 [STATS] 5 s: pulls 75 frames 75 (15.0/s, 23 KiB/s) empty 0 · total frames 159
+18:45:18.386 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:19.386 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:20.386 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:21.387 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:22.387 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:22.607 [STATS] 5 s: pulls 76 frames 77 (15.4/s, 33 KiB/s) empty 0 · total frames 236
+18:45:23.387 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:24.387 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:25.388 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:26.388 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:27.388 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:27.607 [STATS] 5 s: pulls 79 frames 78 (15.6/s, 18 KiB/s) empty 0 · total frames 314
+18:45:28.398 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:29.417 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:30.401 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:31.401 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:32.401 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:32.607 [STATS] 5 s: pulls 73 frames 73 (14.6/s, 33 KiB/s) empty 0 · total frames 387
+18:45:33.401 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:34.402 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:35.402 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:36.402 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:37.402 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:37.607 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 33 KiB/s) empty 0 · total frames 465
+18:45:38.403 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:39.403 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:40.403 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:41.404 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:42.404 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:42.607 [STATS] 5 s: pulls 77 frames 77 (15.4/s, 21 KiB/s) empty 0 · total frames 542
+18:45:43.404 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:44.404 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:45.487 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:46.494 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:47.488 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:47.607 [STATS] 5 s: pulls 72 frames 72 (14.4/s, 27 KiB/s) empty 0 · total frames 614
+18:45:48.522 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:49.524 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:50.520 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:51.522 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:52.523 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:52.608 [STATS] 5 s: pulls 50 frames 50 (10.0/s, 14 KiB/s) empty 0 · total frames 664
+18:45:53.523 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:54.523 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:55.532 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:56.535 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:57.541 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:57.608 [STATS] 5 s: pulls 42 frames 42 (8.4/s, 20 KiB/s) empty 0 · total frames 706
+18:45:58.542 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:45:59.553 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:00.560 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:01.565 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:02.565 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:02.609 [STATS] 5 s: pulls 46 frames 46 (9.2/s, 12 KiB/s) empty 0 · total frames 752
+18:46:03.565 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:04.566 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:05.566 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:06.566 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:07.571 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:07.609 [STATS] 5 s: pulls 75 frames 75 (15.0/s, 36 KiB/s) empty 0 · total frames 827
+18:46:07.704 [CAR_CTRL] <- 0x10631 (0x10630 ack) len=0
+18:46:08.571 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:09.571 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:10.571 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:11.572 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:46:12.038 [SESSION] ending: CAR_CTRL closed (closed by phone)
+18:46:12.609 [STATS] 5 s: pulls 70 frames 70 (14.0/s, 15 KiB/s) empty 0 · total frames 897
+18:47:31.057 [PROBE] <- 127.0.0.1 cmd=0x70000010 {"phoneType":"Android","packageName":"com.cfmoto.cfmotointernational"}
+18:47:31.057 [PROBE] -> 0x70000011 {"status":true} - dialing back
+18:47:31.058 [SESSION #2] phone 127.0.0.1
+18:47:31.058 [:10922] connected to 127.0.0.1:10922
+18:47:31.073 [CAR_CTRL] <- 0x10001 (CAR_CTRL ack) len=0
+18:47:31.193 [CAR_CTRL] -> CLIENT_INFO (channel 37504, flavor 51)
+18:47:31.204 [CAR_CTRL] <- 0x10011 (CLIENT_INFO reply) len=816 {"pxcVersion":"1.0.2","phoneUUID":"55d4b68b-9014-4644-9450-00a9ffe07aa9","phoneBrand":"google","phoneModel":"sdk_gphone64_x86_64","phoneOsVersion":"36","phoneOs":"Android","package":"com.cfmoto.cfmoto
+18:47:31.204 [CAR_CTRL] phone CLIENT_INFO: supportScreenTouch=None supportSyncCorrectTime=False keys=['appVersionFingerPrint', 'bluetoothName', 'encryptedHUID', 'package', 'phoneBrand', 'phoneModel', 'phoneOs', 'phoneOsVersion', 'phoneUUID', 'pubkey', 'pxcVersion', 'supportFunction']...
+18:47:31.204 [:10922] connected to 127.0.0.1:10922
+18:47:31.219 [CAR_DATA] <- 0x20001 (CAR_DATA ack) len=0
+18:47:31.354 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:31.821 [CAR_CTRL] <- 0x10041 (0x10040 ack) len=0
+18:47:31.870 [CAR_CTRL] -> 0x10040, 0x103e0 CHECK_SN
+18:47:31.872 [CAR_CTRL] <- 0x103e1 (CHECK_SN ack) len=0
+18:47:31.873 [CAR_DATA] <- 0x201c0 (CHECK_SN_RESULT) len=91 {"isOk":true,"errCode":0,"errMsg":"","id":"SIMVOGE0000000000000A","client_set":"easy_conn"}
+18:47:32.355 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:32.570 [:10921] connected to 127.0.0.1:10921
+18:47:32.571 [:10921] -> REQ_RV_CONFIG_CAPTURE 1024x512
+18:47:32.584 [:10921] <- RLY_CONFIG_CAPTURE encoder=2 canvas=1024x512
+18:47:33.184 [:10921] -> REQ_RV_DATA_START (112)
+18:47:33.188 [:10921] <- RLY_RV_DATA_START (113)
+18:47:33.355 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:33.491 [CAR_CTRL] <- 0x10451 (QUERY_TIME reply) len=119 {"time":1798310853304,"currentTime":1798314453304,"currentTimeZone":"Europe/Rome","dateTime":"26.12.2026 19:47:33:304"}
+18:47:33.590 [CAR_CTRL] <- 0x10741 (0x10740 ack) len=0
+18:47:33.669 [CAR_CTRL] -> 0x10450 QUERY_TIME, 0x10740, 0x10630
+18:47:33.670 [:10920] connected to 127.0.0.1:10920
+18:47:33.671 [CAR_CTRL] <- 0x10631 (0x10630 ack) len=0
+18:47:33.684 [:10920] first frame 14482 b (starts 00 00 00 01 67 42)
+18:47:34.365 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:35.362 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:36.362 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:37.362 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:37.614 [STATS] 5 s: pulls 64 frames 63 (12.6/s, 20 KiB/s) empty 0 · total frames 960
+18:47:38.363 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:39.363 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:40.363 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:41.369 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:42.370 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:42.614 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 33 KiB/s) empty 0 · total frames 1038
+18:47:43.370 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:44.370 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:45.370 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:46.371 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:47.371 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:47.614 [STATS] 5 s: pulls 77 frames 77 (15.4/s, 32 KiB/s) empty 0 · total frames 1115
+18:47:48.371 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:49.371 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:50.420 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:51.417 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:52.417 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:52.614 [STATS] 5 s: pulls 76 frames 76 (15.2/s, 26 KiB/s) empty 0 · total frames 1191
+18:47:53.417 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:54.417 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:47:55.037 [SESSION] ending: CAR_DATA closed (closed by phone)
+18:47:57.614 [STATS] 5 s: pulls 37 frames 37 (7.4/s, 5 KiB/s) empty 0 · total frames 1228
+18:49:18.923 [PROBE] <- 127.0.0.1 cmd=0x70000010 {"phoneType":"Android","packageName":"com.cfmoto.cfmotointernational"}
+18:49:18.923 [PROBE] -> 0x70000011 {"status":true} - dialing back
+18:49:18.923 [SESSION #3] phone 127.0.0.1
+18:49:18.923 [:10922] connected to 127.0.0.1:10922
+18:49:18.933 [CAR_CTRL] <- 0x10001 (CAR_CTRL ack) len=0
+18:49:19.054 [CAR_CTRL] -> CLIENT_INFO (channel 37504, flavor 51)
+18:49:19.078 [CAR_CTRL] <- 0x10011 (CLIENT_INFO reply) len=812 {"pxcVersion":"1.0.2","phoneUUID":"d7e810b5-e94f-45d9-83bc-20058f9ca2d5","phoneBrand":"google","phoneModel":"sdk_gphone64_x86_64","phoneOsVersion":"36","phoneOs":"Android","package":"com.cfmoto.cfmoto
+18:49:19.079 [CAR_CTRL] phone CLIENT_INFO: supportScreenTouch=None supportSyncCorrectTime=False keys=['appVersionFingerPrint', 'bluetoothName', 'encryptedHUID', 'package', 'phoneBrand', 'phoneModel', 'phoneOs', 'phoneOsVersion', 'phoneUUID', 'pubkey', 'pxcVersion', 'supportFunction']...
+18:49:19.079 [:10922] connected to 127.0.0.1:10922
+18:49:19.088 [CAR_DATA] <- 0x20001 (CAR_DATA ack) len=0
+18:49:19.219 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:19.691 [CAR_CTRL] <- 0x10041 (0x10040 ack) len=0
+18:49:19.740 [CAR_CTRL] -> 0x10040, 0x103e0 CHECK_SN
+18:49:19.742 [CAR_DATA] <- 0x201c0 (CHECK_SN_RESULT) len=91 {"isOk":true,"errCode":0,"errMsg":"","id":"SIMVOGE0000000000000A","client_set":"easy_conn"}
+18:49:19.742 [CAR_CTRL] <- 0x103e1 (CHECK_SN ack) len=0
+18:49:20.219 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:20.440 [:10921] connected to 127.0.0.1:10921
+18:49:20.440 [:10921] -> REQ_RV_CONFIG_CAPTURE 1024x512
+18:49:20.449 [:10921] <- RLY_CONFIG_CAPTURE encoder=2 canvas=1024x512
+18:49:21.050 [:10921] -> REQ_RV_DATA_START (112)
+18:49:21.054 [:10921] <- RLY_RV_DATA_START (113)
+18:49:21.220 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:21.357 [CAR_CTRL] <- 0x10451 (QUERY_TIME reply) len=119 {"time":1798310961168,"currentTime":1798314561168,"currentTimeZone":"Europe/Rome","dateTime":"26.12.2026 19:49:21:168"}
+18:49:21.456 [CAR_CTRL] <- 0x10741 (0x10740 ack) len=0
+18:49:21.535 [CAR_CTRL] -> 0x10450 QUERY_TIME, 0x10740, 0x10630
+18:49:21.536 [:10920] connected to 127.0.0.1:10920
+18:49:21.541 [CAR_CTRL] <- 0x10631 (0x10630 ack) len=0
+18:49:21.551 [:10920] first frame 14482 b (starts 00 00 00 01 67 42)
+18:49:22.220 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:22.616 [STATS] 5 s: pulls 22 frames 22 (4.4/s, 6 KiB/s) empty 0 · total frames 1250
+18:49:23.220 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:24.221 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:25.221 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:26.221 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:27.221 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:27.616 [STATS] 5 s: pulls 80 frames 79 (15.8/s, 33 KiB/s) empty 0 · total frames 1329
+18:49:28.222 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:29.222 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:30.222 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:31.223 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:32.223 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:32.617 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 22 KiB/s) empty 0 · total frames 1407
+18:49:33.223 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:34.223 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:35.223 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:36.224 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:37.224 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:37.617 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 33 KiB/s) empty 0 · total frames 1485
+18:49:38.224 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:39.224 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:40.225 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:41.225 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:42.225 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:42.617 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 31 KiB/s) empty 0 · total frames 1563
+18:49:43.226 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:44.226 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:45.226 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:46.226 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:47.226 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:47.617 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 21 KiB/s) empty 0 · total frames 1641
+18:49:48.227 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:49.227 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:50.227 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:51.233 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:52.230 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:52.617 [STATS] 5 s: pulls 73 frames 74 (14.8/s, 33 KiB/s) empty 0 · total frames 1715
+18:49:53.230 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:54.231 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:55.231 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:56.239 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:57.235 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:57.617 [STATS] 5 s: pulls 75 frames 75 (15.0/s, 21 KiB/s) empty 0 · total frames 1790
+18:49:58.246 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:49:59.243 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:00.245 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:01.260 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:02.248 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:02.618 [STATS] 5 s: pulls 50 frames 49 (9.8/s, 20 KiB/s) empty 0 · total frames 1839
+18:50:03.254 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:04.247 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:05.250 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:06.252 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:07.253 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:07.618 [STATS] 5 s: pulls 43 frames 43 (8.6/s, 15 KiB/s) empty 0 · total frames 1882
+18:50:08.255 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:09.255 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:10.259 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:11.259 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:12.260 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:12.618 [STATS] 5 s: pulls 59 frames 59 (11.8/s, 18 KiB/s) empty 0 · total frames 1941
+18:50:13.260 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:14.260 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:15.260 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:16.261 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:17.261 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:17.618 [STATS] 5 s: pulls 82 frames 82 (16.4/s, 37 KiB/s) empty 0 · total frames 2023
+18:50:18.261 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:19.261 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:20.262 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:21.264 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:21.541 [CAR_CTRL] <- 0x10631 (0x10630 ack) len=0
+18:50:22.263 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:22.619 [STATS] 5 s: pulls 77 frames 78 (15.6/s, 31 KiB/s) empty 0 · total frames 2101
+18:50:23.264 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:24.264 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:25.264 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:26.264 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:27.265 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:27.619 [STATS] 5 s: pulls 79 frames 78 (15.6/s, 24 KiB/s) empty 0 · total frames 2179
+18:50:28.265 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:29.265 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:30.265 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:31.266 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:32.268 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:32.619 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 34 KiB/s) empty 0 · total frames 2257
+18:50:33.267 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:34.267 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:35.267 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:36.268 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:37.268 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:37.619 [STATS] 5 s: pulls 75 frames 76 (15.2/s, 21 KiB/s) empty 0 · total frames 2333
+18:50:38.268 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:39.271 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:40.273 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:41.274 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:42.274 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:42.619 [STATS] 5 s: pulls 78 frames 77 (15.4/s, 30 KiB/s) empty 0 · total frames 2410
+18:50:43.274 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:44.274 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:45.275 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:46.277 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:47.277 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:47.619 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 34 KiB/s) empty 0 · total frames 2488
+18:50:48.277 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:49.278 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:50.278 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:51.278 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:52.279 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:52.621 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 21 KiB/s) empty 0 · total frames 2566
+18:50:53.279 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:54.279 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:55.279 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:56.280 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:57.280 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:57.621 [STATS] 5 s: pulls 79 frames 79 (15.8/s, 33 KiB/s) empty 0 · total frames 2645
+18:50:58.280 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:50:59.284 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:51:00.284 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:51:01.284 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:51:02.284 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:51:02.621 [STATS] 5 s: pulls 75 frames 75 (15.0/s, 25 KiB/s) empty 0 · total frames 2720
+18:51:03.285 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:51:03.945 [SESSION] ending: CAR_CTRL closed (closed by phone)
+18:51:07.621 [STATS] 5 s: pulls 21 frames 21 (4.2/s, 5 KiB/s) empty 0 · total frames 2741
