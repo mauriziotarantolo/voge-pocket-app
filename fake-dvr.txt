@@ -1,0 +1,196 @@
+18:41:08 [CLIPS] making FILE261226-100000-001200F.MP4
+/home/runner/work/voge-pocket-app/voge-pocket-app/scripts/fake_voge_dvr.py:307: DeprecationWarning: VideoStream.width is deprecated; use VideoStream.cctx.width instead
+  st.width, st.height, st.pix_fmt = 1920, 1080, "yuv420p"
+/home/runner/work/voge-pocket-app/voge-pocket-app/scripts/fake_voge_dvr.py:307: DeprecationWarning: VideoStream.height is deprecated; use VideoStream.cctx.height instead
+  st.width, st.height, st.pix_fmt = 1920, 1080, "yuv420p"
+/home/runner/work/voge-pocket-app/voge-pocket-app/scripts/fake_voge_dvr.py:307: DeprecationWarning: VideoStream.pix_fmt is deprecated; use VideoStream.cctx.pix_fmt instead
+  st.width, st.height, st.pix_fmt = 1920, 1080, "yuv420p"
+/home/runner/work/voge-pocket-app/voge-pocket-app/scripts/fake_voge_dvr.py:308: DeprecationWarning: VideoStream.bit_rate is deprecated; use VideoStream.cctx.bit_rate instead
+  st.bit_rate = 4_000_000
+/home/runner/work/voge-pocket-app/voge-pocket-app/scripts/fake_voge_dvr.py:309: DeprecationWarning: VideoStream.options is deprecated; use VideoStream.cctx.options instead
+  st.options = {"preset": "veryfast"}
+18:41:18 [CLIPS] making FILE261226-100000-001200R.MP4
+18:41:26 [CLIPS] making FILE261226-100100-001201F.MP4
+18:41:34 [CLIPS] making FILE261226-100100-001201R.MP4
+18:41:42 [CLIPS] making FILE261226-100200-001202F.MP4
+18:41:49 [CLIPS] making FILE261226-100200-001202R.MP4
+18:41:55 [CLIPS] making FILE261226-100300-001203F.MP4
+18:41:59 [CLIPS] making FILE261226-100300-001203R.MP4
+18:42:03 [CLIPS] making FILE261226-100400-001204F.MP4
+18:42:08 [CLIPS] making FILE261226-100400-001204R.MP4
+18:42:13 [CLIPS] making EMER261226-103200-001232F.MP4
+18:42:18 [CLIPS] making EMER261226-103200-001232R.MP4
+18:42:22 [DVR] fake Voge DVR up: http :80, rtsp :554/liveRTSP/v1 — Ctrl+C to quit
+18:50:35 [HTTP] live view -> front
+18:50:35 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:50:36 [RTSP] client 127.0.0.1
+18:50:36 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:50:36 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:50:37 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:50:37 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:50:57 [RTSP] GET_PARAMETER rtsp://127.0.0.1:554/liveRTSP/v1/
+18:51:10 [RTSP] client gone 127.0.0.1
+18:51:10 [HTTP] live view -> front
+18:51:10 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:51:11 [RTSP] client 127.0.0.1
+18:51:11 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:51:11 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:51:11 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:51:11 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:51:31 [RTSP] GET_PARAMETER rtsp://127.0.0.1:554/liveRTSP/v1/
+18:51:41 [RTSP] client gone 127.0.0.1
+18:51:41 [HTTP] live view -> rear
+18:51:41 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=rear HTTP/1.0" 200 -
+18:51:41 [RTSP] client 127.0.0.1
+18:51:41 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:51:42 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:51:42 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:51:42 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:02 [RTSP] GET_PARAMETER rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:12 [RTSP] client gone 127.0.0.1
+18:52:12 [HTTP] live view -> front
+18:52:12 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:52:13 [RTSP] client 127.0.0.1
+18:52:13 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:13 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:13 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:13 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:15 [RTSP] client gone 127.0.0.1
+18:52:15 [HTTP] live view -> rear
+18:52:15 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=rear HTTP/1.0" 200 -
+18:52:16 [RTSP] client 127.0.0.1
+18:52:16 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:16 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:16 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:16 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:19 [RTSP] client gone 127.0.0.1
+18:52:19 [HTTP] live view -> front
+18:52:19 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:52:19 [RTSP] client 127.0.0.1
+18:52:19 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:20 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:20 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:20 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:22 [RTSP] client gone 127.0.0.1
+18:52:22 [HTTP] live view -> rear
+18:52:22 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=rear HTTP/1.0" 200 -
+18:52:22 [RTSP] client 127.0.0.1
+18:52:22 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:23 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:23 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:23 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:25 [RTSP] client gone 127.0.0.1
+18:52:25 [HTTP] live view -> front
+18:52:25 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:52:26 [RTSP] client 127.0.0.1
+18:52:26 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:26 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:26 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:26 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:28 [RTSP] client gone 127.0.0.1
+18:52:28 [HTTP] live view -> rear
+18:52:28 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=rear HTTP/1.0" 200 -
+18:52:29 [RTSP] client 127.0.0.1
+18:52:29 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:29 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:29 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:29 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:32 [RTSP] client gone 127.0.0.1
+18:52:32 [HTTP] live view -> front
+18:52:32 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:52:32 [RTSP] client 127.0.0.1
+18:52:32 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:33 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:33 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:33 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:35 [RTSP] client gone 127.0.0.1
+18:52:35 [HTTP] live view -> rear
+18:52:35 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=rear HTTP/1.0" 200 -
+18:52:35 [RTSP] client 127.0.0.1
+18:52:35 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:36 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:36 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:36 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:38 [RTSP] client gone 127.0.0.1
+18:52:38 [HTTP] live view -> front
+18:52:38 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:52:39 [RTSP] client 127.0.0.1
+18:52:39 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:39 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:39 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:39 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:42 [RTSP] client gone 127.0.0.1
+18:52:42 [HTTP] live view -> rear
+18:52:42 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=rear HTTP/1.0" 200 -
+18:52:42 [RTSP] client 127.0.0.1
+18:52:42 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:43 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:43 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:43 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:45 [RTSP] client gone 127.0.0.1
+18:52:45 [HTTP] live view -> front
+18:52:45 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:52:46 [RTSP] client 127.0.0.1
+18:52:46 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:46 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:47 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:47 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:49 [RTSP] client gone 127.0.0.1
+18:52:49 [HTTP] live view -> rear
+18:52:49 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=rear HTTP/1.0" 200 -
+18:52:49 [RTSP] client 127.0.0.1
+18:52:49 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:50 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:50 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:50 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:53 [RTSP] client gone 127.0.0.1
+18:52:53 [HTTP] live view -> front
+18:52:53 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:52:53 [RTSP] client 127.0.0.1
+18:52:53 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:54 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:54 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:54 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:56 [RTSP] client gone 127.0.0.1
+18:52:56 [HTTP] live view -> rear
+18:52:56 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=rear HTTP/1.0" 200 -
+18:52:57 [RTSP] client 127.0.0.1
+18:52:57 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:57 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:52:57 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:52:57 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:52:59 [RTSP] client gone 127.0.0.1
+18:52:59 [HTTP] live view -> front
+18:52:59 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:52:59 [HTTP] live view -> rear
+18:52:59 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=rear HTTP/1.0" 200 -
+18:53:00 [RTSP] client 127.0.0.1
+18:53:00 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:53:00 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:53:01 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:53:01 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:53:21 [RTSP] GET_PARAMETER rtsp://127.0.0.1:554/liveRTSP/v1/
+18:53:26 [RTSP] client gone 127.0.0.1
+18:53:26 [HTTP] live view -> front
+18:53:26 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:53:27 [RTSP] client 127.0.0.1
+18:53:27 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:53:27 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:53:27 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:53:27 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:53:31 [RTSP] client gone 127.0.0.1
+18:53:59 [HTTP] live view -> front
+18:53:59 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=set&property=Camera.Preview.Source.1.Camid&value=front HTTP/1.0" 200 -
+18:53:59 [RTSP] client 127.0.0.1
+18:53:59 [RTSP] OPTIONS rtsp://10.0.2.2:554/liveRTSP/v1
+18:54:00 [RTSP] DESCRIBE rtsp://10.0.2.2:554/liveRTSP/v1
+18:54:00 [RTSP] SETUP rtsp://127.0.0.1:554/liveRTSP/v1/track0
+18:54:00 [RTSP] PLAY rtsp://127.0.0.1:554/liveRTSP/v1/
+18:54:20 [RTSP] GET_PARAMETER rtsp://127.0.0.1:554/liveRTSP/v1/
+18:54:40 [RTSP] GET_PARAMETER rtsp://127.0.0.1:554/liveRTSP/v1/
+18:55:00 [RTSP] GET_PARAMETER rtsp://127.0.0.1:554/liveRTSP/v1/
+18:55:10 [RTSP] client gone 127.0.0.1
+18:59:30 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=dir&property=DCIM&format=all&count=16&from=0 HTTP/1.1" 200 -
+18:59:30 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=dir&property=DCIM&format=all&count=16&from=16 HTTP/1.1" 200 -
+18:59:31 [HTTP] dir DCIM from=32: past the end -> 404
+18:59:31 [HTTP] 127.0.0.1 "GET /cgi-bin/Config.cgi?action=dir&property=DCIM&format=all&count=16&from=32 HTTP/1.1" 404 -
