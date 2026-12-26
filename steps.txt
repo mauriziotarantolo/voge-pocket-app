@@ -1,0 +1,113 @@
+=== 18:39:41 simulators
+=== 18:40:59 install
+
+Install command complete in 122 ms
+now:     versionName=4.0 prova 7
+16: wlan0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc noqueue state UP group default qlen 1000
+    inet 10.0.2.16/24 brd 10.0.2.255 scope global wlan0
+       valid_lft forever preferred_lft forever
+  enabled: true
+  state: ON
+  time since enabled: 00:00:06.056
+phone ip 10.0.2.16
+=== 18:42:06 first launch
+tapped 'Inizia' at 540 2221
+tapped 'Strumenti' at 327 2242
+tapped 'Garage' at 753 2239
+tapped 'Guide' at 965 2239
+tapped 'Parcheggio' at 540 2239
+tapped 'Home' at 115 2239
+tapped 'Impostazioni' at 980 239
+text="Versione 4.0 prova 7 (20) · App Android"
+text="Hai l’ultima versione · controllato 26/12/26, 19:42"
+tapped 'Home' at 115 2239
+OK
+tapped 'Parcheggio' at 540 2239
+tapped 'Salva da solo quando' at 154 1364
+tapped 'Home' at 115 2242
+tapped 'Android Auto sul TFT' at 542 902
+tapped 'Torna alla schermata' at 542 2192
+=== 18:44:22 connect
+tapped 'Collega al TFT' at 540 1076
+=== 18:44:59 voice
+tapped 'Prova il microfono' at 540 1903
+tapped 'Inizia la prova' at 540 1286
+=== 18:45:48 camera
+tapped 'Attiva la dashcam' at 540 1725
+tapped 'Ho capito' at 738 2219
+tapped 'Anteriore' at 233 1725
+tapped 'Posteriore' at 540 1992
+tapped 'Tutte e due' at 847 2045
+tapped 'Mappa e retro' at 540 1794
+tapped 'Mappa e davanti' at 233 1878
+tapped 'Mappa' at 847 1878
+=== 18:49:00 Plancia while the TFT is on
+tapped 'Mappa e davanti' at 233 1807
+tapped 'Ho capito' at 738 2221
+tapped 'Torna a Plancia' at 81 206
+18:49:40.616 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+tapped 'Strumenti' at 327 2239
+tapped 'Dashcam SR450X' at 540 1100
+tapped 'Anteriore · Posteriore' at 540 1322
+tapped 'Lasciala sul TFT' at 287 2218
+tapped 'Anteriore · Posteriore' at 540 1322
+tapped 'Usala qui' at 794 2218
+18:50:52.839 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+tapped 'Home' at 115 2239
+tapped 'Android Auto sul TFT' at 542 902
+tapped 'Home' at 115 2239
+tapped 'Android Auto sul TFT' at 542 902
+=== 18:52:26 screen off for 20 s
+18:52:46.285 [CAR_DATA] <- 0x20020 (APPSTATUS_FOREGROUND) len=105 {"displayRotation":0,"width":1080,"height":2400,"enableAccessibility":false,"enableAOAHid":true,"mode":2}
+18:52:46.537 [STATS] 5 s: pulls 78 frames 78 (15.6/s, 31 KiB/s) empty 0 · total frames 6740
+18:52:46 [fake-aa] sent 14700 frames, acknowledged 14699
+=== 18:52:48 stop
+tapped 'Scollega' at 540 1129
+=== 18:53:05 settings pages
+tapped 'Impostazioni' at 1001 206
+tapped 'Comandi dal telefono' at 540 2139
+tapped 'Immagine sul TFT' at 540 1404
+tapped 'Collegamento' at 540 1588
+tapped 'Telecomandino e tasti' at 540 1955
+tapped 'Dashcam' at 540 2286
+tapped 'Scooter abbinato' at 540 1220
+tapped 'Filmati della dashcam' at 540 1735
+=== 18:54:32 second connection: Android Auto only, although the dashcam was on
+tapped 'Orologio del TFT' at 540 1772
+tapped 'Ora continua' at 540 1197
+tapped 'Collega al TFT' at 540 1076
+=== 18:55:48 key off: the spot saves itself
+tapped 'Parcheggio' at 540 2239
+12-26 19:43:46.639  4410  4505 I OpenCfMoto: [PARK] automatic spot on
+12-26 19:53:03.739  4410  4410 I OpenCfMoto: [PARK] link ended: looking for the position ([gps, fused, network])
+12-26 19:53:07.628  4410  4410 I OpenCfMoto: [PARK] spot saved, ±5 m, position -3 s before the key off (found)
+12-26 19:55:48.225  4410  4410 I OpenCfMoto: [PARK] link ended: looking for the position ([gps, fused, network])
+12-26 19:55:52.660  4410  4410 I OpenCfMoto: [PARK] spot saved, ±5 m, position -4 s before the key off (found)
+=== 18:57:10 activities
+      topResumedActivity=ActivityRecord{7c187ce u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+      * Hist  #1: ActivityRecord{7c187ce u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+    mLastPausedActivity: ActivityRecord{f76ca14 u0 it.vogepocket.tft/it.vogepocket.app.MainActivity t8}
+    * Hist  #1: ActivityRecord{f76ca14 u0 it.vogepocket.tft/it.vogepocket.app.MainActivity t8}
+    * Hist  #0: ActivityRecord{b6a2fdd u0 it.vogepocket.tft/dev.zanderp.opencfmoto.MainActivity t8}
+    Resumed: ActivityRecord{7c187ce u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7}
+=== 18:57:10 video received by the TFT
+-rw-r--r-- 1 runner runner 17190103 Dec 26 18:55 /home/runner/work/voge-pocket-app/voge-pocket-app/test-out/tft.h264
+stream,1024,512,7668
+19:47:37.154  OpenCfMoto: [CAM-2] in turns
+19:48:09.858  OpenCfMoto: [CAM-2] 10 turns in 32 s
+18:44:35 [fake-aa] RESULT service discovery ok, head unit: ['Plancia', 'AA', '2024', 'vogepocket', 'Plancia', 'AA', '1', '0.1.0', 'Plancia']
+18:44:36 [fake-aa] RESULT streaming 1280x720 test video, 240 frames in loop
+18:46:10 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 
+18:46:12 [fake-aa] RESULT laid out again in 768 x 580
+18:46:46 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 
+18:46:48 [fake-aa] RESULT laid out again in 1280 x 580
+18:48:23 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 
+18:48:25 [fake-aa] RESULT laid out again in 768 x 580
+18:48:55 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 
+18:48:57 [fake-aa] RESULT laid out again in 1280 x 580
+18:49:21 [fake-aa] RESULT new margins from the app: left 0, top 70, right 512, bottom 70 
+18:49:23 [fake-aa] RESULT laid out again in 768 x 580
+18:50:26 [fake-aa] RESULT new margins from the app: left 0, top 70, right 0, bottom 70 
+18:50:28 [fake-aa] RESULT laid out again in 1280 x 580
+18:54:58 [fake-aa] RESULT service discovery ok, head unit: ['Plancia', 'AA', '2024', 'vogepocket', 'Plancia', 'AA', '1', '0.1.0', 'Plancia']
+18:55:00 [fake-aa] RESULT streaming 1280x720 test video, 240 frames in loop
